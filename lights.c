@@ -295,7 +295,7 @@ void init_lights()
 	glLightfv(GL_LIGHT7,GL_AMBIENT,no_light);
 	glLightfv(GL_LIGHT7,GL_SPECULAR,no_light);
 	glLightfv(GL_LIGHT7,GL_DIFFUSE,no_light);
-	glLightf(GL_LIGHT7,GL_CONSTANT_ATTENUATION,0);
+	glLightf(GL_LIGHT7,GL_CONSTANT_ATTENUATION,1.0f);
 	glEnable(GL_LIGHT7);
 
 	ec_add_light(GL_LIGHT4);
